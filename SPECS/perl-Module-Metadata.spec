@@ -1,6 +1,6 @@
 Name:		perl-Module-Metadata
 Version:	1.000033
-Release:	395%{?dist}
+Release:	396%{?dist}
 Summary:	Gather package and POD information from perl module files
 License:	GPL+ or Artistic
 URL:		http://search.cpan.org/dist/Module-Metadata/
@@ -67,6 +67,9 @@ make test
 %{_mandir}/man3/Module::Metadata.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.000033-396
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.000033-395
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
